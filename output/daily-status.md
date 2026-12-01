@@ -65,3 +65,4 @@
 | 2026-11-28 | 1c6a436 | PASS tests/test_causality.py |
 | 2026-11-29 | 127ae5f | PASS tests/test_causality.py |
 | 2026-11-30 | 792ab95 | PASS tests/test_causality.py |
+| 2026-12-01 | 7e46881 | PASS tests/test_causality.py |
